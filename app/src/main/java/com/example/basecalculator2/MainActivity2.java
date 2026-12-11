@@ -65,3 +65,31 @@ public class  MainActivity2 extends AppCompatActivity implements AdapterView.OnI
         });
     }
 
+    @Override
+    public void onItemSelected(AdapterView<?> parent, View view, int pos, long rowid) {
+        int num = seriesValues[pos];
+        showNumberIdCard(num, pos + 1);
+    }
+
+    @Override
+    public void onNothingSelected(AdapterView<?> parent) {
+        tvDetails.setText("לא נבחר פריט");
+    }
+
+    private void showNumberIdCard(int num, int index) {
+        String decStr = String.valueOf(num);
+        String binStr = Integer.toBinaryString(num);
+        String hexStr = Integer.toHexString(num).toUpperCase();
+        String parity = (num % 2 == 0) ? "זוגי" : "אי-זוגי";
+        int setBitsCount = Integer.bitCount(num);
+
+        String details = "איבר מס' " + index + ":\n\n" +
+                "DEC: " + decStr + "\n" +
+                "BIN: " + binStr + "\n" +
+                "HEX: " + hexStr + "\n\n" +
+                "סוג: " + parity + "\n" +
+                "ביטים דולקים (1): " + setBitsCount;
+
+        tvDetails.setText(details);
+    }
+}

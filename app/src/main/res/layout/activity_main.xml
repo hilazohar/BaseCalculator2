@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="מחשבון בסיסי ספירה"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <EditText
+        android:id="@+id/etStartNum"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="הכנס מספר שלם התחלתי"
+        android:inputType="numberSigned"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etStep"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="הכנס גודל קפיצה (Step)"
+        android:inputType="numberSigned"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="בחר בסיס להצגת הרשימה:"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <RadioGroup
+        android:id="@+id/rgBase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <RadioButton
+            android:id="@+id/rbDec"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="עשרוני (DEC)" />
+
+        <RadioButton
+            android:id="@+id/rbBin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="בינארי (BIN)" />
+
+        <RadioButton
+            android:id="@+id/rbHex"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="הקסדצימלי (HEX)" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/tvError"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#D32F2F"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="הצג סדרה"
+        android:textSize="18sp" />
+
+</LinearLayout>
